@@ -1,0 +1,286 @@
+<?xml version='1.0' encoding='utf-8'?>
+<pluginApps>
+  <pluginApp applicationType="VehicleInformation" applicationWeight="208" text="FuelDeck">
+    <entryButton id="1" action="10">
+      <properties>
+        <property id="23" value="2" />
+      </properties>
+    </entryButton>
+    <actions>
+      <hmiAction id="10" target="100" />
+      <hmiAction id="40" target="101" />
+      <hmiAction id="44" target="102" />
+      <hmiAction id="45" target="103" />
+      <hmiAction id="46" target="104" />
+      <hmiAction id="47" target="105" />
+      <raAction id="41" />
+      <raAction id="42" />
+      <raAction id="43" />
+      <raAction id="80" />
+      <raAction id="81" />
+      <raAction id="82" />
+      <raAction id="83" />
+      <raAction id="84" />
+      <raAction id="85" />
+    </actions>
+    <models>
+      <imageIdModel id="65" imageId="58200" />
+      <raDataModel id="52" modelType="Richtext" />
+      <raDataModel id="53" modelType="Richtext" />
+      <raDataModel id="54" modelType="Richtext" />
+      <raDataModel id="55" modelType="Richtext" />
+      <raDataModel id="56" modelType="Richtext" />
+      <raDataModel id="57" modelType="Richtext" />
+      <raDataModel id="58" modelType="Richtext" />
+      <raDataModel id="59" modelType="Richtext" />
+      <imageIdModel id="70" imageId="58222" />
+      <imageIdModel id="71" imageId="58222" />
+      <imageIdModel id="72" imageId="58222" />
+      <imageIdModel id="73" imageId="58222" />
+      <imageIdModel id="74" imageId="58222" />
+      <imageIdModel id="75" imageId="58222" />
+      <imageIdModel id="76" imageId="58222" />
+      <imageIdModel id="77" imageId="58222" />
+    </models>
+    <hmiStates>
+      <hmiState id="100" text="FuelDeck">
+        <optionComponents>
+          <button id="200" action="40" text="Fuel target" />
+          <button id="201" action="44" text="FuelDeck settings" />
+        </optionComponents>
+        <components>
+          <image id="202" model="65">
+            <properties>
+              <property id="20" value="32" />
+              <property id="21" value="14" />
+              <property id="9" value="1200" />
+              <property id="10" value="430" />
+              <property id="2" value="false" />
+              <property id="3" value="true" />
+            </properties>
+          </image>
+          <label id="203" model="56">
+            <properties>
+              <property id="20" value="80" />
+              <property id="21" value="30" />
+              <property id="9" value="600" />
+              <property id="10" value="40" />
+            </properties>
+          </label>
+          <label id="204" text="E85">
+            <properties>
+              <property id="20" value="96" />
+              <property id="21" value="90" />
+              <property id="9" value="340" />
+              <property id="10" value="40" />
+            </properties>
+          </label>
+          <image id="205" model="70">
+            <properties>
+              <property id="20" value="96" />
+              <property id="21" value="132" />
+              <property id="9" value="54" />
+              <property id="10" value="116" />
+              <property id="2" value="false" />
+              <property id="3" value="true" />
+            </properties>
+          </image>
+          <image id="206" model="71">
+            <properties>
+              <property id="20" value="150" />
+              <property id="21" value="132" />
+              <property id="9" value="54" />
+              <property id="10" value="116" />
+              <property id="2" value="false" />
+              <property id="3" value="true" />
+            </properties>
+          </image>
+          <image id="207" model="72">
+            <properties>
+              <property id="20" value="204" />
+              <property id="21" value="132" />
+              <property id="9" value="54" />
+              <property id="10" value="116" />
+              <property id="2" value="false" />
+              <property id="3" value="true" />
+            </properties>
+          </image>
+          <image id="208" model="73">
+            <properties>
+              <property id="20" value="258" />
+              <property id="21" value="132" />
+              <property id="9" value="54" />
+              <property id="10" value="116" />
+              <property id="2" value="false" />
+              <property id="3" value="true" />
+            </properties>
+          </image>
+          <label id="209" text="gal">
+            <properties>
+              <property id="20" value="324" />
+              <property id="21" value="198" />
+              <property id="9" value="150" />
+              <property id="10" value="44" />
+            </properties>
+          </label>
+          <label id="210" text="91 octane">
+            <properties>
+              <property id="20" value="688" />
+              <property id="21" value="90" />
+              <property id="9" value="340" />
+              <property id="10" value="40" />
+            </properties>
+          </label>
+          <image id="211" model="74">
+            <properties>
+              <property id="20" value="688" />
+              <property id="21" value="132" />
+              <property id="9" value="54" />
+              <property id="10" value="116" />
+              <property id="2" value="false" />
+              <property id="3" value="true" />
+            </properties>
+          </image>
+          <image id="212" model="75">
+            <properties>
+              <property id="20" value="742" />
+              <property id="21" value="132" />
+              <property id="9" value="54" />
+              <property id="10" value="116" />
+              <property id="2" value="false" />
+              <property id="3" value="true" />
+            </properties>
+          </image>
+          <image id="213" model="76">
+            <properties>
+              <property id="20" value="796" />
+              <property id="21" value="132" />
+              <property id="9" value="54" />
+              <property id="10" value="116" />
+              <property id="2" value="false" />
+              <property id="3" value="true" />
+            </properties>
+          </image>
+          <image id="214" model="77">
+            <properties>
+              <property id="20" value="850" />
+              <property id="21" value="132" />
+              <property id="9" value="54" />
+              <property id="10" value="116" />
+              <property id="2" value="false" />
+              <property id="3" value="true" />
+            </properties>
+          </image>
+          <label id="215" text="gal">
+            <properties>
+              <property id="20" value="916" />
+              <property id="21" value="198" />
+              <property id="9" value="150" />
+              <property id="10" value="44" />
+            </properties>
+          </label>
+          <label id="216" text="In tank">
+            <properties>
+              <property id="20" value="96" />
+              <property id="21" value="342" />
+              <property id="9" value="250" />
+              <property id="10" value="30" />
+            </properties>
+          </label>
+          <label id="217" model="52">
+            <properties>
+              <property id="20" value="96" />
+              <property id="21" value="374" />
+              <property id="9" value="250" />
+              <property id="10" value="44" />
+            </properties>
+          </label>
+          <label id="218" text="Ethanol now">
+            <properties>
+              <property id="20" value="380" />
+              <property id="21" value="342" />
+              <property id="9" value="250" />
+              <property id="10" value="30" />
+            </properties>
+          </label>
+          <label id="219" model="53">
+            <properties>
+              <property id="20" value="380" />
+              <property id="21" value="374" />
+              <property id="9" value="250" />
+              <property id="10" value="44" />
+            </properties>
+          </label>
+          <label id="220" text="Fuel level">
+            <properties>
+              <property id="20" value="664" />
+              <property id="21" value="342" />
+              <property id="9" value="250" />
+              <property id="10" value="30" />
+            </properties>
+          </label>
+          <label id="221" model="54">
+            <properties>
+              <property id="20" value="664" />
+              <property id="21" value="374" />
+              <property id="9" value="250" />
+              <property id="10" value="44" />
+            </properties>
+          </label>
+          <label id="222" text="After fill">
+            <properties>
+              <property id="20" value="948" />
+              <property id="21" value="342" />
+              <property id="9" value="250" />
+              <property id="10" value="30" />
+            </properties>
+          </label>
+          <label id="223" model="55">
+            <properties>
+              <property id="20" value="948" />
+              <property id="21" value="374" />
+              <property id="9" value="250" />
+              <property id="10" value="44" />
+            </properties>
+          </label>
+        </components>
+      </hmiState>
+      <hmiState id="101" parentId="100" text="Fuel target">
+        <components>
+          <label id="224" model="56" />
+          <button id="225" action="41" text="E30" />
+          <button id="226" action="42" text="E40" />
+          <button id="227" action="43" text="E50" />
+        </components>
+      </hmiState>
+      <hmiState id="102" parentId="100" text="FuelDeck settings">
+        <components>
+          <button id="228" action="45" text="" model="57" />
+          <button id="229" action="46" text="" model="58" />
+          <button id="230" action="47" text="" model="59" />
+        </components>
+      </hmiState>
+      <hmiState id="103" parentId="102" text="E85 pump %">
+        <components>
+          <label id="231" model="57" />
+          <button id="232" action="80" text="Lower" />
+          <button id="233" action="81" text="Raise" />
+        </components>
+      </hmiState>
+      <hmiState id="104" parentId="102" text="91 octane %">
+        <components>
+          <label id="234" model="58" />
+          <button id="235" action="82" text="Lower" />
+          <button id="236" action="83" text="Raise" />
+        </components>
+      </hmiState>
+      <hmiState id="105" parentId="102" text="Tank size">
+        <components>
+          <label id="237" model="59" />
+          <button id="238" action="84" text="Lower" />
+          <button id="239" action="85" text="Raise" />
+        </components>
+      </hmiState>
+    </hmiStates>
+  </pluginApp>
+</pluginApps>

@@ -1,0 +1,10 @@
+# Build outputs (regenerate with the steps in README)
+native/out/
+native/frameworks/
+tools/installer/payload/
+
+# Release artifacts (attach to the GitHub Release, do not commit)
+release/
+
+# macOS
+.DS_Store
